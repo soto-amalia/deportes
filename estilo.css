@@ -26,3 +26,12 @@ ol li {
   background-color: #e3624e;
 }
 hr { border: none; border-top: 3px solid rgba(139,26,26,.12); margin: 2.5em 0; }
+#bici{
+display: flex;
+gap: 2rem;
+}
+#bici img{
+display: block;
+width: 100%;
+
+}
