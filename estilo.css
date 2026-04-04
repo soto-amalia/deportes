@@ -1,15 +1,28 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400&display=swap');
 body {
     font-family: monospace;
     max-width: 900px;
     margin: 40px auto;
-    background-color: #ff907f;
+    background-color: #ffb5aa;
     
 }
 h1 {
-    font-size: 5rem ;
+    font-size: 3rem ;
     border-bottom: 3px solid rgb(79, 11, 11);
+    font-family: 'Playfair Display', Courier, monospace;
 }
 h2 {
-    font-size: 3rem ;
+    font-size: 2rem ;
     color: rgb(97, 14, 14);
+    font-family: 'Playfair Display', Courier, monospace;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
+ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+ol li {
+  font-size: .85rem; padding: 4px 12px;
+  border: 1px solid rgba(139,26,26,.12); border-radius: 100px;
+  background-color: #e3624e;
+}
+hr { border: none; border-top: 3px solid rgba(139,26,26,.12); margin: 2.5em 0; }
