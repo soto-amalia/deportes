@@ -19,8 +19,11 @@ h2 {
     letter-spacing: 3px;
     text-transform: uppercase;
 }
-ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
-ol li {
+ol, ul { list-style: none; 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 6px; }
+li {
   font-size: .85rem; padding: 4px 12px;
   border: 1px solid rgba(139,26,26,.12); border-radius: 100px;
   background-color: #e3624e;
@@ -34,4 +37,12 @@ gap: 2rem;
 display: block;
 width: 100%;
 
+}
+#patinaje img{
+    display: block;
+    width: 100%;
+}
+#snow img{
+    width: 50px;
+    height: auto;
 }
